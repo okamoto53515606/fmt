@@ -6,25 +6,25 @@
     <meta name="referrer" content="no-referrer" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#001f3f" />
-    <meta name="description" content="日本語やスペースをURLで使える形式（パーセントエンコーディング）に変換・復元。%E3%81%82 のような文字列を読める文字に戻します。二重エンコードも解除。入力はブラウザの外に出ません。" />
+    <meta name="description" content="URLエンコード（パーセントエンコーディング）された文字列を、読める日本語に戻します（%E3%81%82 → あ）。二重エンコードも解除。URLはホスト・パス・クエリに分解します。文字をエンコードする機能はありません。入力はブラウザの外に出ません。" />
     <link rel="canonical" href="https://fmt.okamomedia.tokyo/url-encode/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="fmt" />
     <meta property="og:locale" content="ja_JP" />
-    <meta property="og:title" content="URLエンコード・デコード｜日本語をパーセントエンコーディングに変換" />
-    <meta property="og:description" content="日本語やスペースをURLで使える形式（パーセントエンコーディング）に変換・復元。%E3%81%82 のような文字列を読める文字に戻します。二重エンコードも解除。入力はブラウザの外に出ません。" />
+    <meta property="og:title" content="URLエンコードを解除｜%E3%81%82 を日本語に戻す（送信なし）" />
+    <meta property="og:description" content="URLエンコード（パーセントエンコーディング）された文字列を、読める日本語に戻します（%E3%81%82 → あ）。二重エンコードも解除。URLはホスト・パス・クエリに分解します。文字をエンコードする機能はありません。入力はブラウザの外に出ません。" />
     <meta property="og:url" content="https://fmt.okamomedia.tokyo/url-encode/" />
     <meta property="og:image" content="https://fmt.okamomedia.tokyo/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="URLエンコード・デコード｜日本語をパーセントエンコーディングに変換" />
-    <meta name="twitter:description" content="日本語やスペースをURLで使える形式（パーセントエンコーディング）に変換・復元。%E3%81%82 のような文字列を読める文字に戻します。二重エンコードも解除。入力はブラウザの外に出ません。" />
+    <meta name="twitter:title" content="URLエンコードを解除｜%E3%81%82 を日本語に戻す（送信なし）" />
+    <meta name="twitter:description" content="URLエンコード（パーセントエンコーディング）された文字列を、読める日本語に戻します（%E3%81%82 → あ）。二重エンコードも解除。URLはホスト・パス・クエリに分解します。文字をエンコードする機能はありません。入力はブラウザの外に出ません。" />
     <meta name="twitter:image" content="https://fmt.okamomedia.tokyo/og.png" />
-    <title>URLエンコード・デコード｜日本語をパーセントエンコーディングに変換 | fmt</title>
+    <title>URLエンコードを解除｜%E3%81%82 を日本語に戻す（送信なし） | fmt</title>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="../src/style.css" />
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://fmt.okamomedia.tokyo/url-encode/#app","name":"URLエンコード・デコード","url":"https://fmt.okamomedia.tokyo/url-encode/","description":"日本語やスペースをURLで使える形式（パーセントエンコーディング）に変換・復元。%E3%81%82 のような文字列を読める文字に戻します。二重エンコードも解除。入力はブラウザの外に出ません。","applicationCategory":"DeveloperApplication","operatingSystem":"Any (web browser)","browserRequirements":"JavaScript が有効なブラウザ","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"featureList":["パーセントエンコーディングへの変換と復元","二重エンコードの解除","URLのホスト・パス・クエリへの分解","追跡用パラメータ（utm_* など）の指摘","文字化けの判定と復元"],"isPartOf":{"@id":"https://fmt.okamomedia.tokyo/#website"},"publisher":{"@id":"https://fmt.okamomedia.tokyo/#publisher"}},{"@type":"BreadcrumbList","@id":"https://fmt.okamomedia.tokyo/url-encode/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"fmt","item":"https://fmt.okamomedia.tokyo/"},{"@type":"ListItem","position":2,"name":"ツール一覧","item":"https://fmt.okamomedia.tokyo/tools/"},{"@type":"ListItem","position":3,"name":"URLエンコード","item":"https://fmt.okamomedia.tokyo/url-encode/"}]},{"@type":"FAQPage","@id":"https://fmt.okamomedia.tokyo/url-encode/#faq","mainEntity":[{"@type":"Question","name":"%E3%81%82 は何と読みますか？","acceptedAnswer":{"@type":"Answer","text":"「あ」です。UTF-8では「あ」が E3 81 82 の3バイトなので、1バイトずつ %＋16進にしたものが %E3%81%82 になります。"}},{"@type":"Question","name":"「+」は空白ですか？","acceptedAnswer":{"@type":"Answer","text":"フォーム送信（application/x-www-form-urlencoded）では + は空白を表します。一方URLのパス部分では + は文字そのものです。どちらの文脈かで意味が変わります。"}},{"@type":"Question","name":"エンコードしたのに、ブラウザのアドレスバーでは日本語のままに見えます","acceptedAnswer":{"@type":"Answer","text":"ブラウザは表示用にデコードして見せているだけで、内部ではエンコードされた形で送っています。コピーしてメモ帳などに貼ると %E3… の形を確認できます。"}},{"@type":"Question","name":"入力したURLはどこかに送信されますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。解析はブラウザ内のWeb Workerで完結し、CSPで外部通信を禁止しています。サーバーが無いため、送る先そのものがありません。"}},{"@type":"Question","name":"Shift_JISのURLも復元できますか？","acceptedAnswer":{"@type":"Answer","text":"文字コードの情報が文字列に含まれていないため、UTF-8以外で作られた文字列は化けることがあります。化けた場合は「文字化け」として判定し、復元できる型かどうかを表示します。"}}]}]}</script>  </head>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://fmt.okamomedia.tokyo/url-encode/#app","name":"URLエンコードを解除（パーセントデコード）","url":"https://fmt.okamomedia.tokyo/url-encode/","description":"URLエンコード（パーセントエンコーディング）された文字列を、読める日本語に戻します（%E3%81%82 → あ）。二重エンコードも解除。URLはホスト・パス・クエリに分解します。文字をエンコードする機能はありません。入力はブラウザの外に出ません。","applicationCategory":"DeveloperApplication","operatingSystem":"Any (web browser)","browserRequirements":"JavaScript が有効なブラウザ","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"featureList":["パーセントエンコーディング（%E3%81%82 など）の解除","二重エンコードの解除","URLのホスト・パス・クエリへの分解","追跡用パラメータ（utm_* など）の指摘","文字化けの判定と復元"],"isPartOf":{"@id":"https://fmt.okamomedia.tokyo/#website"},"publisher":{"@id":"https://fmt.okamomedia.tokyo/#publisher"}},{"@type":"BreadcrumbList","@id":"https://fmt.okamomedia.tokyo/url-encode/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"fmt","item":"https://fmt.okamomedia.tokyo/"},{"@type":"ListItem","position":2,"name":"ツール一覧","item":"https://fmt.okamomedia.tokyo/tools/"},{"@type":"ListItem","position":3,"name":"URLエンコード解除","item":"https://fmt.okamomedia.tokyo/url-encode/"}]},{"@type":"FAQPage","@id":"https://fmt.okamomedia.tokyo/url-encode/#faq","mainEntity":[{"@type":"Question","name":"%E3%81%82 は何と読みますか？","acceptedAnswer":{"@type":"Answer","text":"「あ」です。UTF-8では「あ」が E3 81 82 の3バイトなので、1バイトずつ %＋16進にしたものが %E3%81%82 になります。"}},{"@type":"Question","name":"「+」は空白ですか？","acceptedAnswer":{"@type":"Answer","text":"フォーム送信（application/x-www-form-urlencoded）では + は空白を表します。一方URLのパス部分では + は文字そのものです。どちらの文脈かで意味が変わります。"}},{"@type":"Question","name":"文字をURLエンコード（%E3… の形に変換）できますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。このツールは解除（デコード）専用で、エンコードは行いません。ブラウザの開発者ツール（F12）のコンソールで encodeURIComponent(\"あ\") を実行すると、変換後の文字列を確認できます。"}},{"@type":"Question","name":"エンコードされたURLをアドレスバーに貼ると、日本語のままに見えます","acceptedAnswer":{"@type":"Answer","text":"ブラウザは表示用にデコードして見せているだけで、内部ではエンコードされた形で送っています。コピーしてメモ帳などに貼ると %E3… の形を確認できます。"}},{"@type":"Question","name":"入力したURLはどこかに送信されますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。解析はブラウザ内のWeb Workerで完結し、CSPで外部通信を禁止しています。サーバーが無いため、送る先そのものがありません。"}},{"@type":"Question","name":"Shift_JISのURLも復元できますか？","acceptedAnswer":{"@type":"Answer","text":"文字コードの情報が文字列に含まれていないため、UTF-8以外で作られた文字列は化けることがあります。化けた場合は「文字化け」として判定し、復元できる型かどうかを表示します。"}}]}]}</script>  </head>
   <body class="lp" data-tool="url-encode">
     <header class="topbar">
       <a class="brand" href="../">
@@ -41,10 +41,10 @@
     </header>
 <div class="lp-hero">
         <nav class="lp-crumb" aria-label="パンくず">
-          <a href="../">fmt</a><span aria-hidden="true">›</span><a href="../tools/">ツール一覧</a><span aria-hidden="true">›</span><span>URLエンコード</span>
+          <a href="../">fmt</a><span aria-hidden="true">›</span><a href="../tools/">ツール一覧</a><span aria-hidden="true">›</span><span>URLエンコード解除</span>
         </nav>
-        <h1>URLエンコード・デコード</h1>
-        <p class="lp-lead">URLエンコード（パーセントエンコーディング）は、日本語やスペースなどURLに直接書けない文字を「%」＋16進数に置き換える仕組みです。このページでは変換と復元の両方を、ブラウザの中だけで行えます。</p>
+        <h1>URLエンコードを解除（パーセントデコード）</h1>
+        <p class="lp-lead">URLエンコード（パーセントエンコーディング）は、日本語やスペースなどURLに直接書けない文字を「%」＋16進数に置き換える仕組みです。このページは、その<strong>解除（デコード）専用</strong>です。<code>%E3%81%82</code> のような文字列を貼ると、元の文字に戻して中身を説明します。文字をエンコードする機能はありません。</p>
         <p class="lp-jump"><a href="#guide">このページの解説とよくある質問を読む</a></p>
       </div>
 
@@ -142,6 +142,10 @@
   英数字と <code>-</code> <code>.</code> <code>_</code> <code>~</code> は変換されません（unreserved characters）。
   それ以外は、たとえ <code>/</code> のような記号でも「区切りとしての意味を消したいとき」はエンコードします。
 </p>
+<p>
+  このツールが扱うのは、この表の<strong>右から左</strong>（<code>%E3%81%82</code> → <code>あ</code>）の向きだけです。
+  左から右（文字を <code>%</code> 付きの形に変換する）は行いません。
+</p>
 
         </section>
         <section class="lp-section">
@@ -163,6 +167,19 @@
   <li>追跡用パラメータ（<code>utm_*</code>、<code>gclid</code> など）を見つけて指摘します</li>
   <li>解除した先がJSONやJWTだった場合は、続けてその形式として解析します</li>
 </ul>
+
+        </section>
+        <section class="lp-section">
+          <h2>エンコード（文字を % の形に変換する）はできません</h2>
+
+<p>
+  fmt は「意味がわからない文字列を読む」ためのツールで、変換して何かを作る機能は持っていません。
+  Base64・16進・Unicodeエスケープも同じで、解除はできますが、変換する側はありません。
+</p>
+<p>
+  文字をパーセントエンコーディングしたいときは、ブラウザの開発者ツール（F12）のコンソールで
+  <code>encodeURIComponent('あ')</code> を実行すると、変換後の文字列を確認できます。
+</p>
 
         </section>
         <section class="lp-section">
@@ -204,7 +221,11 @@
             <p>フォーム送信（application/x-www-form-urlencoded）では + は空白を表します。一方URLのパス部分では + は文字そのものです。どちらの文脈かで意味が変わります。</p>
           </details>
           <details class="lp-faq-item">
-            <summary>エンコードしたのに、ブラウザのアドレスバーでは日本語のままに見えます</summary>
+            <summary>文字をURLエンコード（%E3… の形に変換）できますか？</summary>
+            <p>いいえ。このツールは解除（デコード）専用で、エンコードは行いません。ブラウザの開発者ツール（F12）のコンソールで encodeURIComponent("あ") を実行すると、変換後の文字列を確認できます。</p>
+          </details>
+          <details class="lp-faq-item">
+            <summary>エンコードされたURLをアドレスバーに貼ると、日本語のままに見えます</summary>
             <p>ブラウザは表示用にデコードして見せているだけで、内部ではエンコードされた形で送っています。コピーしてメモ帳などに貼ると %E3… の形を確認できます。</p>
           </details>
           <details class="lp-faq-item">
@@ -219,7 +240,7 @@
         <section class="lp-section">
           <h2>関連するツール</h2>
           <ul class="lp-related">
-          <li><a href="../base64/">Base64エンコード・デコード</a> — テキストをBase64に、Base64をテキストに変換。日本語（UTF-8）対応、URL-s…</li>
+          <li><a href="../base64/">Base64 デコード</a> — Base64の文字列をテキストに戻します。日本語（UTF-8）対応、URL-safe形式も判…</li>
           <li><a href="../jwt/">JWT デコード</a> — JWT（JSON Web Token）を貼ると、ヘッダ・Payload・有効期限（exp /…</li>
           <li><a href="../json/">JSON 整形・構文チェック</a> — JSONを貼ると整形し、構文エラーがあれば何行目の何文字目かとよくある原因を日本語で示します…</li>
             <li><a href="../tools/">ツール一覧（すべて見る）</a></li>

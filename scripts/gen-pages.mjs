@@ -370,7 +370,7 @@ ${list}
 - 実行場所: ブラウザ内（Web Worker）。入力は保存しない（localStorage も使わない）
 - 対応形式: JWT / JSON / XML / HTML / CSV / TSV / ログ / メール(.eml) / Cookie / URL / PEM / 画像(EXIF・QR) / Base64 / URLエンコード / 16進 / Unicodeエスケープ / Markdown / 文字化け / ハッシュ / 日時 / エラーメッセージ
 - 上限: テキスト 4MB、画像 25MB・1枚
-- できないこと: 復号（暗号化データの中身）、ハッシュの逆算、JWT の署名検証、証明書の失効確認、EXIF の削除
+- できないこと: エンコード（テキスト→Base64 / 文字→URLエンコード）、復号（暗号化データの中身）、ハッシュの逆算、JWT の署名検証、証明書の失効確認、EXIF の削除
 - ソースコード: ${SITE.repo}
 
 ## 問い合わせ

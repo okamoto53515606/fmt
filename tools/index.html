@@ -24,7 +24,7 @@
     <title>ツール一覧｜ブラウザ完結のデコード＆整形ツール fmt | fmt</title>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="../src/style.css" />
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://fmt.okamomedia.tokyo/tools/","name":"ツール一覧｜ブラウザ完結のデコード＆整形ツール fmt","description":"URLエンコード、Base64、JWT、JSON、EXIF・GPSなど、貼るだけで中身が分かるツールの一覧。すべてブラウザ内で完結し、入力は送信されません。","url":"https://fmt.okamomedia.tokyo/tools/","isPartOf":{"@id":"https://fmt.okamomedia.tokyo/#website"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"URLエンコード・デコード","url":"https://fmt.okamomedia.tokyo/url-encode/"},{"@type":"ListItem","position":2,"name":"Base64エンコード・デコード","url":"https://fmt.okamomedia.tokyo/base64/"},{"@type":"ListItem","position":3,"name":"JWT デコード","url":"https://fmt.okamomedia.tokyo/jwt/"},{"@type":"ListItem","position":4,"name":"JSON 整形・構文チェック","url":"https://fmt.okamomedia.tokyo/json/"},{"@type":"ListItem","position":5,"name":"写真のEXIF・GPS位置情報を確認","url":"https://fmt.okamomedia.tokyo/exif/"}]}},{"@type":"BreadcrumbList","@id":"https://fmt.okamomedia.tokyo/tools/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"fmt","item":"https://fmt.okamomedia.tokyo/"},{"@type":"ListItem","position":2,"name":"ツール一覧","item":"https://fmt.okamomedia.tokyo/tools/"}]}]}</script>  </head>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"CollectionPage","@id":"https://fmt.okamomedia.tokyo/tools/","name":"ツール一覧｜ブラウザ完結のデコード＆整形ツール fmt","description":"URLエンコード、Base64、JWT、JSON、EXIF・GPSなど、貼るだけで中身が分かるツールの一覧。すべてブラウザ内で完結し、入力は送信されません。","url":"https://fmt.okamomedia.tokyo/tools/","isPartOf":{"@id":"https://fmt.okamomedia.tokyo/#website"},"mainEntity":{"@type":"ItemList","itemListElement":[{"@type":"ListItem","position":1,"name":"URLエンコードを解除（パーセントデコード）","url":"https://fmt.okamomedia.tokyo/url-encode/"},{"@type":"ListItem","position":2,"name":"Base64 デコード","url":"https://fmt.okamomedia.tokyo/base64/"},{"@type":"ListItem","position":3,"name":"JWT デコード","url":"https://fmt.okamomedia.tokyo/jwt/"},{"@type":"ListItem","position":4,"name":"JSON 整形・構文チェック","url":"https://fmt.okamomedia.tokyo/json/"},{"@type":"ListItem","position":5,"name":"写真のEXIF・GPS位置情報を確認","url":"https://fmt.okamomedia.tokyo/exif/"}]}},{"@type":"BreadcrumbList","@id":"https://fmt.okamomedia.tokyo/tools/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"fmt","item":"https://fmt.okamomedia.tokyo/"},{"@type":"ListItem","position":2,"name":"ツール一覧","item":"https://fmt.okamomedia.tokyo/tools/"}]}]}</script>  </head>
   <body class="lp lp-hub">
     <header class="topbar">
       <a class="brand" href="../">
@@ -51,12 +51,12 @@
         <h2>目的から探す</h2>
         <ul class="lp-cards">
             <li class="lp-card">
-              <a href="../url-encode/"><strong>URLエンコード・デコード</strong></a>
-              <span>日本語やスペースをURLで使える形式（パーセントエンコーディング）に変換・復元。%E3%81%82 のような文字列を読める文字に戻します。二重エンコードも解除。入力はブラウザの外に出ません。</span>
+              <a href="../url-encode/"><strong>URLエンコードを解除（パーセントデコード）</strong></a>
+              <span>URLエンコード（パーセントエンコーディング）された文字列を、読める日本語に戻します（%E3%81%82 → あ）。二重エンコードも解除。URLはホスト・パス・クエリに分解します。文字をエンコードする機能はありません。入力はブラウザの外に出ません。</span>
             </li>
             <li class="lp-card">
-              <a href="../base64/"><strong>Base64エンコード・デコード</strong></a>
-              <span>テキストをBase64に、Base64をテキストに変換。日本語（UTF-8）対応、URL-safe形式も判定。data URIを貼れば画像として表示・保存できます。入力はブラウザの外に出ません。</span>
+              <a href="../base64/"><strong>Base64 デコード</strong></a>
+              <span>Base64の文字列をテキストに戻します。日本語（UTF-8）対応、URL-safe形式も判定。data URIを貼れば画像として表示・保存できます。解除した先がJSONやJWTなら続けて解析します。入力はブラウザの外に出ません。</span>
             </li>
             <li class="lp-card">
               <a href="../jwt/"><strong>JWT デコード</strong></a>

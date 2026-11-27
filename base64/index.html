@@ -6,25 +6,25 @@
     <meta name="referrer" content="no-referrer" />
     <meta name="color-scheme" content="dark" />
     <meta name="theme-color" content="#001f3f" />
-    <meta name="description" content="テキストをBase64に、Base64をテキストに変換。日本語（UTF-8）対応、URL-safe形式も判定。data URIを貼れば画像として表示・保存できます。入力はブラウザの外に出ません。" />
+    <meta name="description" content="Base64の文字列をテキストに戻します。日本語（UTF-8）対応、URL-safe形式も判定。data URIを貼れば画像として表示・保存できます。解除した先がJSONやJWTなら続けて解析します。入力はブラウザの外に出ません。" />
     <link rel="canonical" href="https://fmt.okamomedia.tokyo/base64/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="fmt" />
     <meta property="og:locale" content="ja_JP" />
-    <meta property="og:title" content="Base64エンコード・デコード｜日本語も文字化けせず変換（送信なし）" />
-    <meta property="og:description" content="テキストをBase64に、Base64をテキストに変換。日本語（UTF-8）対応、URL-safe形式も判定。data URIを貼れば画像として表示・保存できます。入力はブラウザの外に出ません。" />
+    <meta property="og:title" content="Base64 デコード｜Base64をテキストに戻す（日本語も文字化けせず表示）" />
+    <meta property="og:description" content="Base64の文字列をテキストに戻します。日本語（UTF-8）対応、URL-safe形式も判定。data URIを貼れば画像として表示・保存できます。解除した先がJSONやJWTなら続けて解析します。入力はブラウザの外に出ません。" />
     <meta property="og:url" content="https://fmt.okamomedia.tokyo/base64/" />
     <meta property="og:image" content="https://fmt.okamomedia.tokyo/og.png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Base64エンコード・デコード｜日本語も文字化けせず変換（送信なし）" />
-    <meta name="twitter:description" content="テキストをBase64に、Base64をテキストに変換。日本語（UTF-8）対応、URL-safe形式も判定。data URIを貼れば画像として表示・保存できます。入力はブラウザの外に出ません。" />
+    <meta name="twitter:title" content="Base64 デコード｜Base64をテキストに戻す（日本語も文字化けせず表示）" />
+    <meta name="twitter:description" content="Base64の文字列をテキストに戻します。日本語（UTF-8）対応、URL-safe形式も判定。data URIを貼れば画像として表示・保存できます。解除した先がJSONやJWTなら続けて解析します。入力はブラウザの外に出ません。" />
     <meta name="twitter:image" content="https://fmt.okamomedia.tokyo/og.png" />
-    <title>Base64エンコード・デコード｜日本語も文字化けせず変換（送信なし） | fmt</title>
+    <title>Base64 デコード｜Base64をテキストに戻す（日本語も文字化けせず表示） | fmt</title>
     <link rel="icon" href="../favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="../src/style.css" />
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://fmt.okamomedia.tokyo/base64/#app","name":"Base64エンコード・デコード","url":"https://fmt.okamomedia.tokyo/base64/","description":"テキストをBase64に、Base64をテキストに変換。日本語（UTF-8）対応、URL-safe形式も判定。data URIを貼れば画像として表示・保存できます。入力はブラウザの外に出ません。","applicationCategory":"DeveloperApplication","operatingSystem":"Any (web browser)","browserRequirements":"JavaScript が有効なブラウザ","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"featureList":["テキストとBase64の相互変換","URL-safe Base64 の判定","Base64を解除した先の形式の再判定（JSON・画像など）","data URI の画像表示と保存","日本語（UTF-8）の文字化け検出"],"isPartOf":{"@id":"https://fmt.okamomedia.tokyo/#website"},"publisher":{"@id":"https://fmt.okamomedia.tokyo/#publisher"}},{"@type":"BreadcrumbList","@id":"https://fmt.okamomedia.tokyo/base64/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"fmt","item":"https://fmt.okamomedia.tokyo/"},{"@type":"ListItem","position":2,"name":"ツール一覧","item":"https://fmt.okamomedia.tokyo/tools/"},{"@type":"ListItem","position":3,"name":"Base64","item":"https://fmt.okamomedia.tokyo/base64/"}]},{"@type":"FAQPage","@id":"https://fmt.okamomedia.tokyo/base64/#faq","mainEntity":[{"@type":"Question","name":"Base64は暗号化ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。鍵を使わない、誰でも元に戻せる変換です。秘匿したいデータには暗号化が必要です。"}},{"@type":"Question","name":"日本語が文字化けします","acceptedAnswer":{"@type":"Answer","text":"Base64はバイト列の変換で、文字コードの情報を含みません。元のテキストがUTF-8以外（Shift_JISなど）で作られていると化けます。このツールは化けを検出し、復元できる型かどうかを表示します。"}},{"@type":"Question","name":"末尾の「=」は必要ですか？","acceptedAnswer":{"@type":"Answer","text":"3バイトの倍数にならないときに付くパディングです。省略される規格（URL-safe）もあるため、無くてもデコードできる場合があります。"}},{"@type":"Question","name":"画像もBase64にできますか？","acceptedAnswer":{"@type":"Answer","text":"このツールはテキスト入力が対象です。画像をBase64にしたい場合は、data URI（data:image/png;base64,…）を貼ると中身を画像として表示・保存できます。"}},{"@type":"Question","name":"入力した内容は送信されますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。変換はブラウザ内で完結し、CSPで外部通信を禁止しています。入力は保存されず、再読み込みで消えます。"}}]}]}</script>  </head>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://fmt.okamomedia.tokyo/base64/#app","name":"Base64 デコード","url":"https://fmt.okamomedia.tokyo/base64/","description":"Base64の文字列をテキストに戻します。日本語（UTF-8）対応、URL-safe形式も判定。data URIを貼れば画像として表示・保存できます。解除した先がJSONやJWTなら続けて解析します。入力はブラウザの外に出ません。","applicationCategory":"DeveloperApplication","operatingSystem":"Any (web browser)","browserRequirements":"JavaScript が有効なブラウザ","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"JPY"},"featureList":["Base64文字列の解除（テキスト・画像へ）","URL-safe Base64 の判定","Base64を解除した先の形式の再判定（JSON・画像など）","data URI の画像表示と保存","日本語（UTF-8）の文字化け検出"],"isPartOf":{"@id":"https://fmt.okamomedia.tokyo/#website"},"publisher":{"@id":"https://fmt.okamomedia.tokyo/#publisher"}},{"@type":"BreadcrumbList","@id":"https://fmt.okamomedia.tokyo/base64/#breadcrumb","itemListElement":[{"@type":"ListItem","position":1,"name":"fmt","item":"https://fmt.okamomedia.tokyo/"},{"@type":"ListItem","position":2,"name":"ツール一覧","item":"https://fmt.okamomedia.tokyo/tools/"},{"@type":"ListItem","position":3,"name":"Base64","item":"https://fmt.okamomedia.tokyo/base64/"}]},{"@type":"FAQPage","@id":"https://fmt.okamomedia.tokyo/base64/#faq","mainEntity":[{"@type":"Question","name":"Base64は暗号化ですか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。鍵を使わない、誰でも元に戻せる変換です。秘匿したいデータには暗号化が必要です。"}},{"@type":"Question","name":"日本語が文字化けします","acceptedAnswer":{"@type":"Answer","text":"Base64はバイト列の変換で、文字コードの情報を含みません。元のテキストがUTF-8以外（Shift_JISなど）で作られていると化けます。このツールは化けを検出し、復元できる型かどうかを表示します。"}},{"@type":"Question","name":"末尾の「=」は必要ですか？","acceptedAnswer":{"@type":"Answer","text":"3バイトの倍数にならないときに付くパディングです。省略される規格（URL-safe）もあるため、無くてもデコードできる場合があります。"}},{"@type":"Question","name":"画像をBase64に変換できますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。このツールは解除専用で、エンコードは行いません。逆に、data:image/png;base64,… の形（data URI）を貼れば、中身を画像として表示・保存できます。"}},{"@type":"Question","name":"テキストをBase64に変換できますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。このツールは解除（デコード）専用です。開発者ツールのコンソールで btoa(...) を使うか、送信先のサービス側の機能を使ってください。"}},{"@type":"Question","name":"入力した内容は送信されますか？","acceptedAnswer":{"@type":"Answer","text":"いいえ。変換はブラウザ内で完結し、CSPで外部通信を禁止しています。入力は保存されず、再読み込みで消えます。"}}]}]}</script>  </head>
   <body class="lp" data-tool="base64">
     <header class="topbar">
       <a class="brand" href="../">
@@ -43,8 +43,8 @@
         <nav class="lp-crumb" aria-label="パンくず">
           <a href="../">fmt</a><span aria-hidden="true">›</span><a href="../tools/">ツール一覧</a><span aria-hidden="true">›</span><span>Base64</span>
         </nav>
-        <h1>Base64エンコード・デコード</h1>
-        <p class="lp-lead">Base64は、画像やバイナリなどのデータを英数字64種類だけの文字列に変換する方式です。このページではテキスト→Base64、Base64→テキストの両方向を、ブラウザの中だけで変換できます。</p>
+        <h1>Base64 デコード</h1>
+        <p class="lp-lead">Base64は、画像やバイナリなどのデータを英数字64種類だけの文字列に変換する方式です。このページは、その<strong>解除（デコード）専用</strong>です。Base64を貼ると元のテキストや画像に戻し、中身が何なのかを説明します。テキストをBase64に変換する機能はありません。</p>
         <p class="lp-jump"><a href="#guide">このページの解説とよくある質問を読む</a></p>
       </div>
 
@@ -133,6 +133,9 @@
   つまりデータ量は約33%増えます。メール（MIME）、JSON、data URI、JWTなどで使われているのは、
   「通信経路で壊れない文字だけにする」ためです。
 </p>
+<p>
+  このツールが扱うのは、逆方向（<code>TWFu</code> → <code>Man</code>）だけです。
+</p>
 
         </section>
         <section class="lp-section">
@@ -152,6 +155,21 @@
   Base64は「バイト列」を変換する方式で、文字コードの情報を持ちません。
   文字列をUTF-8のバイト列にしてから変換していないと、復元したときに化けます。
   このツールはUTF-8として復元し、化けた場合は「文字化け」として判定して、復元できる型かどうかを示します。
+</p>
+
+        </section>
+        <section class="lp-section">
+          <h2>エンコード（テキストを Base64 に変換する）はできません</h2>
+
+<p>
+  fmt は「意味がわからない文字列を読む」ためのツールで、変換して何かを作る機能は持っていません。
+  Base64への変換（エンコード）は行いません。URLエンコード・16進・Unicodeエスケープも同じで、解除だけを扱います。
+</p>
+<p>
+  変換したいときは、ブラウザの開発者ツール（F12）のコンソールで
+  <code>btoa('hello')</code> を実行すると結果を確認できます。
+  日本語はそのままでは渡せないため、<code>btoa(String.fromCharCode(...new TextEncoder().encode('あ')))</code> のように
+  UTF-8のバイト列に直してから渡します。
 </p>
 
         </section>
@@ -204,8 +222,12 @@
             <p>3バイトの倍数にならないときに付くパディングです。省略される規格（URL-safe）もあるため、無くてもデコードできる場合があります。</p>
           </details>
           <details class="lp-faq-item">
-            <summary>画像もBase64にできますか？</summary>
-            <p>このツールはテキスト入力が対象です。画像をBase64にしたい場合は、data URI（data:image/png;base64,…）を貼ると中身を画像として表示・保存できます。</p>
+            <summary>画像をBase64に変換できますか？</summary>
+            <p>いいえ。このツールは解除専用で、エンコードは行いません。逆に、data:image/png;base64,… の形（data URI）を貼れば、中身を画像として表示・保存できます。</p>
+          </details>
+          <details class="lp-faq-item">
+            <summary>テキストをBase64に変換できますか？</summary>
+            <p>いいえ。このツールは解除（デコード）専用です。開発者ツールのコンソールで btoa(...) を使うか、送信先のサービス側の機能を使ってください。</p>
           </details>
           <details class="lp-faq-item">
             <summary>入力した内容は送信されますか？</summary>
@@ -215,7 +237,7 @@
         <section class="lp-section">
           <h2>関連するツール</h2>
           <ul class="lp-related">
-          <li><a href="../url-encode/">URLエンコード・デコード</a> — 日本語やスペースをURLで使える形式（パーセントエンコーディング）に変換・復元。%E3%81…</li>
+          <li><a href="../url-encode/">URLエンコードを解除（パーセントデコード）</a> — URLエンコード（パーセントエンコーディング）された文字列を、読める日本語に戻します（%E3…</li>
           <li><a href="../jwt/">JWT デコード</a> — JWT（JSON Web Token）を貼ると、ヘッダ・Payload・有効期限（exp /…</li>
           <li><a href="../json/">JSON 整形・構文チェック</a> — JSONを貼ると整形し、構文エラーがあれば何行目の何文字目かとよくある原因を日本語で示します…</li>
             <li><a href="../tools/">ツール一覧（すべて見る）</a></li>
